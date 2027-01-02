@@ -14,7 +14,7 @@ Let p ≥ 3 be an odd prime, h ≥ 4, and E = (ℤ/p)^h act freely on a connecte
 
 - `paper/carlsson_const_deg_large_p_v2.pdf`: the paper (v2, 45 pages).
 - `paper/carlsson_const_deg_large_p_v2.tex`: its LaTeX source.
-- `lean/`: placeholder folder (will hold the Lean proof of this paper when available).
+- `lean/`: Lean 4 formalization files (see `lean/README.md`).
 - `SHA256SUMS`: checksums of the files.
 
 Earlier versions remain available at their tags.
@@ -22,6 +22,7 @@ Earlier versions remain available at their tags.
 ## License
 
 - The paper (`paper/`): Copyright (C) Dave Goel 2026–now. All rights reserved.
+- The Lean 4 files and the documentation of this repository: Copyright (C) Dave Goel 2026–now. All rights reserved.
 
 <!-- TIMESTAMP_PROOFS_START -->
 ## Cryptographic Timestamp Proofs

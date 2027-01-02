@@ -1,0 +1,42 @@
+{
+  "challenge_module": "RegistryChallenge",
+  "solution_module": "RegistrySolution",
+  "definition_names": [],
+  "theorem_names": [
+    "CarlssonSegre.dualChernRel_from_roots",
+    "CarlssonSegre.segre_duality_identity",
+    "CarlssonSegre.segre_chern_universal_caps",
+    "CarlssonSegre.lacunary_segre_multiplication",
+    "CarlssonSegre.pieri_hook_schur",
+    "CarlssonSegre.hook_coeff_eq_hook_schur",
+    "CarlssonSegre.finite_m_pringsheim_abstract",
+    "CarlssonSegre.R_abs_values_and_limit",
+    "CarlssonSegre.finite_m_pringsheim_sharp",
+    "CarlssonSegre.R_sharp_values",
+    "CarlssonSegre.low_rank_exact_confinement_t1",
+    "CarlssonSegre.low_rank_exact_confinement_t2",
+    "CarlssonSegre.low_rank_exact_confinement_t3",
+    "CarlssonSegre.universal_odd_degree_thresholds",
+    "CarlssonSegre.sharpness_t3",
+    "CarlssonSegre.sharpness_t4_p11",
+    "CarlssonSegre.sharpness_toeplitz_injective_iff",
+    "CarlssonSegre.sharpness_blowup_ring",
+    "CarlssonSegre.chow_factorization_degree_elimination",
+    "CarlssonSegre.rank_floor_divisorial_elimination",
+    "CarlssonSegre.nilpotent_norm_rank_bound",
+    "CarlssonSegre.euler_parity_and_total_norm_rank_cap",
+    "CarlssonSegre.parity_euler_T_le_1_collapse",
+    "CarlssonSegre.krull_codim_lower_bound",
+    "CarlssonSegre.parity_euler_small_rank_classification",
+    "CarlssonSegre.simultaneous_zariski_max_rank",
+    "CarlssonSegre.double_triple_end_caps",
+    "CarlssonSegre.h5_nonpd_and_prime_table",
+    "CarlssonSegre.sigma_transfer_assembly"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}
